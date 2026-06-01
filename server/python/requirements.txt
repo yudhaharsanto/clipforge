@@ -1,0 +1,7 @@
+# ClipForge local transcription (faster-whisper).
+# Install with:  pip install -r requirements.txt
+#
+# faster-whisper is a CTranslate2 reimplementation of OpenAI Whisper that runs
+# locally on CPU (int8) or GPU (float16) with word-level timestamps. No cloud
+# transcription service or API key is required for the default "local" mode.
+faster-whisper>=1.0.0

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets / env
+.env
+.env.local
+*.local
+
+# ClipForge runtime data
+uploads/
+output/
+state/
+
+# Python (local transcription)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
